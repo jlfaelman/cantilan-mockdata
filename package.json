@@ -1,0 +1,29 @@
+{
+  "name": "mqtt-data-publisher",
+  "version": "1.0.0",
+  "description": "MQTT client that publishes sensor data every 15 minutes",
+  "main": "mqtt-client.js",
+  "scripts": {
+    "start": "node mqtt-client.js",
+    "test": "node test-connection.js",
+    "dev": "nodemon mqtt-client.js"
+  },
+  "keywords": [
+    "mqtt",
+    "iot",
+    "sensors",
+    "data-publisher"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mqtt": "^5.3.4",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

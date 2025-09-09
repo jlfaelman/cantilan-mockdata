@@ -1,0 +1,13 @@
+# MQTT Broker Configuration
+MQTT_BROKER_HOST=20.2.208.15
+MQTT_BROKER_PORT=1883
+MQTT_USERNAME=
+MQTT_PASSWORD=
+MQTT_TOPIC=cantilan-data-topic
+
+# Optional: Customize publish interval (in minutes)
+PUBLISH_INTERVAL_MINUTES=15
+
+# Optional: Logging configuration
+LOG_LEVEL=info
+LOG_FILE=mqtt-client.log
